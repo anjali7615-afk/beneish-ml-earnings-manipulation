@@ -151,24 +151,34 @@ This helps assess whether machine learning models rely on financial indicators s
 beneish-ml-earnings-manipulation/
 │
 ├── data/
-│   ├── raw/
-│   └── processed/
+│   └── README.md
+│
+├── docs/
+│   └── README.md
 │
 ├── notebooks/
 │
 ├── results/
-│   ├── metrics/
-│   └── figures/
+│   ├── contrasts.csv
+│   ├── importance.csv
+│   ├── importance_mean.csv
+│   ├── metrics_by_year.csv
+│   ├── metrics_summary.csv
+│   ├── predictions.csv.gz
+│   ├── run_metadata.json
+│   └── ...
 │
 ├── src/
+│   ├── analysis.py
+│   ├── features.py
+│   ├── figures.py
+│   ├── make_tables.py
+│   └── run_experiment.py
 │
 ├── tests/
 │
-├── docs/
-│
-├── README.md
-├── requirements.txt
-└── .gitignore
+├── .gitignore
+└── README.md
 ```
 
 ## Limitations
@@ -184,13 +194,14 @@ The study acknowledges several limitations:
 
 ## Current Repository Status
 
-This repository is currently being organised for research reproducibility.
+The repository contains the Python implementation, experiment outputs, performance metrics and supporting metadata.
 
-The original Python implementation and dataset are pending recovery and verification.
+The original source dataset is not included and must be obtained separately from the source repository. The processed analytical panel is generated
+by the experiment pipeline and is not committed.
 
-Model results and performance figures documented above are based on the accompanying research paper and have not yet been independently reproduced from the repository.
-
-*The XGBoost and SHAP results require verification against the final implementation. The current paper preview notes that these dependencies were unavailable during its generation.*
+The reported results are based on the saved experiment outputs. A complete
+independent end-to-end reproduction of the experiment has not yet been
+verified.
 
 ## Future Scope
 
