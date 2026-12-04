@@ -1,30 +1,58 @@
-# Python cache
-__pycache__/
+Python cache
+
+pycache/
 *.py[cod]
 
-# Virtual environments
+Virtual environments
+
 venv/
 .venv/
 env/
 
-# Jupyter
+Jupyter
+
 .ipynb_checkpoints/
 
-# IDE settings
+IDE settings
+
 .vscode/
 .idea/
 
-# Operating system
+Operating system
+
 .DS_Store
 Thumbs.db
 
-# Environment variables
-.env
+Environment variables
 
-# Raw and sensitive datasets
+.env
+.env.*
+
+Raw and sensitive datasets
+
 data/raw/*
 !data/raw/README.md
 
-# Temporary files
+Generated processed datasets
+
+data/clean_panel.csv
+data/clean_panel.csv.gz
+data/processed/
+
+Temporary files
+
 *.log
 *.tmp
+*.temp
+
+Model and experiment temporary files
+
+*.pkl
+*.pickle
+*.joblib
+
+Python packaging
+
+build/
+dist/
+*.egg-info/
